@@ -1,8 +1,8 @@
 import 'package:go_router/go_router.dart';
 import 'package:lamma/core/localization/app_localizations.dart';
 import 'package:lamma/features/history/presentation/history_screen.dart';
-import 'package:lamma/features/home/presentation/home_screen.dart';
-import 'package:lamma/features/settings/presentation/settings_screen.dart';
+import 'package:lamma/features/home/presentation/screens/home_screen.dart';
+import 'package:lamma/features/settings/presentation/screens/settings_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'app_routes.dart';
