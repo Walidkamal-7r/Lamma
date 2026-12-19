@@ -1,4 +1,6 @@
+
 import 'package:hive_flutter/hive_flutter.dart';
+import 'package:lamma/core/localization/app_localizations.dart';
 import 'package:lamma/core/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -18,9 +20,13 @@ class MyApp extends StatelessWidget {
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system,
-      home: const Scaffold(
-        body: Center(child: Text('Lamma')),
+        locale: const Locale('ar'),
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        home: Scaffold(
+          body: Center(child: Text('Text'),
       ),
+        )
     );
   }
 }

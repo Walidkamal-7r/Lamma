@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "Lamma",
+  "homeTitle": "Home",
+  "historyTitle": "History",
+  "settingsTitle": "Settings",
+  "themeMode": "Theme",
+  "language": "Language"
+}
